@@ -1,0 +1,324 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Lenovo\\source\\repos\\Project\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CC58C33B-7E41-47BA-AFEC-C566E17D9011}|Project\\Project.csproj|c:\\users\\lenovo\\source\\repos\\project\\project\\scene.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC58C33B-7E41-47BA-AFEC-C566E17D9011}|Project\\Project.csproj|solutionrelative:project\\scene.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC58C33B-7E41-47BA-AFEC-C566E17D9011}|Project\\Project.csproj|C:\\Users\\Lenovo\\source\\repos\\Project\\project\\formmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC58C33B-7E41-47BA-AFEC-C566E17D9011}|Project\\Project.csproj|solutionrelative:project\\formmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC58C33B-7E41-47BA-AFEC-C566E17D9011}|Project\\Project.csproj|C:\\Users\\Lenovo\\source\\repos\\Project\\project\\shape.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC58C33B-7E41-47BA-AFEC-C566E17D9011}|Project\\Project.csproj|solutionrelative:project\\shape.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC58C33B-7E41-47BA-AFEC-C566E17D9011}|Project\\Project.csproj|C:\\Users\\Lenovo\\source\\repos\\Project\\project\\colorcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC58C33B-7E41-47BA-AFEC-C566E17D9011}|Project\\Project.csproj|solutionrelative:project\\colorcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC58C33B-7E41-47BA-AFEC-C566E17D9011}|Project\\Project.csproj|C:\\Users\\Lenovo\\source\\repos\\Project\\project\\deletecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC58C33B-7E41-47BA-AFEC-C566E17D9011}|Project\\Project.csproj|solutionrelative:project\\deletecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC58C33B-7E41-47BA-AFEC-C566E17D9011}|Project\\Project.csproj|C:\\Users\\Lenovo\\source\\repos\\Project\\project\\rectangle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC58C33B-7E41-47BA-AFEC-C566E17D9011}|Project\\Project.csproj|solutionrelative:project\\rectangle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC58C33B-7E41-47BA-AFEC-C566E17D9011}|Project\\Project.csproj|C:\\Users\\Lenovo\\source\\repos\\Project\\project\\triangle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC58C33B-7E41-47BA-AFEC-C566E17D9011}|Project\\Project.csproj|solutionrelative:project\\triangle.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC58C33B-7E41-47BA-AFEC-C566E17D9011}|Project\\Project.csproj|C:\\Users\\Lenovo\\source\\repos\\Project\\project\\selectcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC58C33B-7E41-47BA-AFEC-C566E17D9011}|Project\\Project.csproj|solutionrelative:project\\selectcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC58C33B-7E41-47BA-AFEC-C566E17D9011}|Project\\Project.csproj|C:\\Users\\Lenovo\\source\\repos\\Project\\project\\movecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC58C33B-7E41-47BA-AFEC-C566E17D9011}|Project\\Project.csproj|solutionrelative:project\\movecommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC58C33B-7E41-47BA-AFEC-C566E17D9011}|Project\\Project.csproj|c:\\users\\lenovo\\source\\repos\\project\\project\\formmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{CC58C33B-7E41-47BA-AFEC-C566E17D9011}|Project\\Project.csproj|solutionrelative:project\\formmain.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC58C33B-7E41-47BA-AFEC-C566E17D9011}|Project\\Project.csproj|C:\\Users\\Lenovo\\source\\repos\\Project\\project\\createcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC58C33B-7E41-47BA-AFEC-C566E17D9011}|Project\\Project.csproj|solutionrelative:project\\createcommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC58C33B-7E41-47BA-AFEC-C566E17D9011}|Project\\Project.csproj|C:\\Users\\Lenovo\\source\\repos\\Project\\project\\icommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC58C33B-7E41-47BA-AFEC-C566E17D9011}|Project\\Project.csproj|solutionrelative:project\\icommand.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC58C33B-7E41-47BA-AFEC-C566E17D9011}|Project\\Project.csproj|C:\\Users\\Lenovo\\source\\repos\\Project\\project\\scene.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC58C33B-7E41-47BA-AFEC-C566E17D9011}|Project\\Project.csproj|solutionrelative:project\\scene.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC58C33B-7E41-47BA-AFEC-C566E17D9011}|Project\\Project.csproj|C:\\Users\\Lenovo\\source\\repos\\Project\\project\\ellipse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC58C33B-7E41-47BA-AFEC-C566E17D9011}|Project\\Project.csproj|solutionrelative:project\\ellipse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC58C33B-7E41-47BA-AFEC-C566E17D9011}|Project\\Project.csproj|C:\\Users\\Lenovo\\source\\repos\\Project\\project\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC58C33B-7E41-47BA-AFEC-C566E17D9011}|Project\\Project.csproj|solutionrelative:project\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC58C33B-7E41-47BA-AFEC-C566E17D9011}|Project\\Project.csproj|C:\\Users\\Lenovo\\source\\repos\\Project\\project\\commandhistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC58C33B-7E41-47BA-AFEC-C566E17D9011}|Project\\Project.csproj|solutionrelative:project\\commandhistory.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC58C33B-7E41-47BA-AFEC-C566E17D9011}|Project\\Project.csproj|C:\\Users\\Lenovo\\source\\repos\\Project\\project\\shapetype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC58C33B-7E41-47BA-AFEC-C566E17D9011}|Project\\Project.csproj|solutionrelative:project\\shapetype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CC58C33B-7E41-47BA-AFEC-C566E17D9011}|Project\\Project.csproj|C:\\Users\\Lenovo\\source\\repos\\Project\\project\\validate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CC58C33B-7E41-47BA-AFEC-C566E17D9011}|Project\\Project.csproj|solutionrelative:project\\validate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "FormMain.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\Project\\Project\\FormMain.cs",
+              "RelativeDocumentMoniker": "Project\\FormMain.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\Project\\Project\\FormMain.cs",
+              "RelativeToolTip": "Project\\FormMain.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAF0AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-06T09:52:11.771Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Scene.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\Project\\Project\\Scene.cs",
+              "RelativeDocumentMoniker": "Project\\Scene.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\Project\\Project\\Scene.cs",
+              "RelativeToolTip": "Project\\Scene.cs",
+              "ViewState": "AQIAAJgAAAAAAAAAAAAuwJ0AAAARAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-14T17:07:21.296Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Shape.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\Project\\Project\\Shape.cs",
+              "RelativeDocumentMoniker": "Project\\Shape.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\Project\\Project\\Shape.cs",
+              "RelativeToolTip": "Project\\Shape.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA4AAABAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-11T16:59:45.387Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "MoveCommand.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\Project\\Project\\MoveCommand.cs",
+              "RelativeDocumentMoniker": "Project\\MoveCommand.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\Project\\Project\\MoveCommand.cs",
+              "RelativeToolTip": "Project\\MoveCommand.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAAAoAAAAZAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-27T15:58:55.894Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "SelectCommand.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\Project\\Project\\SelectCommand.cs",
+              "RelativeDocumentMoniker": "Project\\SelectCommand.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\Project\\Project\\SelectCommand.cs",
+              "RelativeToolTip": "Project\\SelectCommand.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAABUAAAAjAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-27T17:37:38.451Z",
+              "IsPinned": true,
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ColorCommand.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\Project\\Project\\ColorCommand.cs",
+              "RelativeDocumentMoniker": "Project\\ColorCommand.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\Project\\Project\\ColorCommand.cs",
+              "RelativeToolTip": "Project\\ColorCommand.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAqwA4AAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-27T16:01:07.005Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "Triangle.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\Project\\Project\\Triangle.cs",
+              "RelativeDocumentMoniker": "Project\\Triangle.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\Project\\Project\\Triangle.cs",
+              "RelativeToolTip": "Project\\Triangle.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAqwB8AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-11T17:29:43.463Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Rectangle.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\Project\\Project\\Rectangle.cs",
+              "RelativeDocumentMoniker": "Project\\Rectangle.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\Project\\Project\\Rectangle.cs",
+              "RelativeToolTip": "Project\\Rectangle.cs",
+              "ViewState": "AQIAAAkAAAAAAAAAAAAAAAwAAAABAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-06T07:24:44.455Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "DeleteCommand.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\Project\\Project\\DeleteCommand.cs",
+              "RelativeDocumentMoniker": "Project\\DeleteCommand.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\Project\\Project\\DeleteCommand.cs",
+              "RelativeToolTip": "Project\\DeleteCommand.cs",
+              "ViewState": "AQIAAAMAAAAAAAAAAAAAABAAAAAcAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-27T16:07:05.654Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "FormMain.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\Project\\Project\\FormMain.cs",
+              "RelativeDocumentMoniker": "Project\\FormMain.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\Project\\Project\\FormMain.cs [Design]",
+              "RelativeToolTip": "Project\\FormMain.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-05T20:39:49.679Z",
+              "EditorCaption": " [Design]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "CreateCommand.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\Project\\Project\\CreateCommand.cs",
+              "RelativeDocumentMoniker": "Project\\CreateCommand.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\Project\\Project\\CreateCommand.cs",
+              "RelativeToolTip": "Project\\CreateCommand.cs",
+              "ViewState": "AQIAAAUAAAAAAAAAAAAAABoAAAAmAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-27T16:03:36.554Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "ICommand.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\Project\\Project\\ICommand.cs",
+              "RelativeDocumentMoniker": "Project\\ICommand.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\Project\\Project\\ICommand.cs",
+              "RelativeToolTip": "Project\\ICommand.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAwAAAAFAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-27T15:56:59.003Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Scene.Designer.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\Project\\Project\\Scene.Designer.cs",
+              "RelativeDocumentMoniker": "Project\\Scene.Designer.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\Project\\Project\\Scene.Designer.cs",
+              "RelativeToolTip": "Project\\Scene.Designer.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-05-01T07:23:43.337Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\Project\\Project\\Program.cs",
+              "RelativeDocumentMoniker": "Project\\Program.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\Project\\Project\\Program.cs",
+              "RelativeToolTip": "Project\\Program.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAqwA0AAAAsAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-06T07:24:30.804Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Ellipse.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\Project\\Project\\Ellipse.cs",
+              "RelativeDocumentMoniker": "Project\\Ellipse.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\Project\\Project\\Ellipse.cs",
+              "RelativeToolTip": "Project\\Ellipse.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAAAwAAABSAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-11T17:17:48.786Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "CommandHistory.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\Project\\Project\\CommandHistory.cs",
+              "RelativeDocumentMoniker": "Project\\CommandHistory.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\Project\\Project\\CommandHistory.cs",
+              "RelativeToolTip": "Project\\CommandHistory.cs",
+              "ViewState": "AQIAAAQAAAAAAAAAAAAswCYAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-30T16:41:32.331Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Validate.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\Project\\Project\\Validate.cs",
+              "RelativeDocumentMoniker": "Project\\Validate.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\Project\\Project\\Validate.cs",
+              "RelativeToolTip": "Project\\Validate.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAAAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-25T11:17:49.265Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "ShapeType.cs",
+              "DocumentMoniker": "C:\\Users\\Lenovo\\source\\repos\\Project\\Project\\ShapeType.cs",
+              "RelativeDocumentMoniker": "Project\\ShapeType.cs",
+              "ToolTip": "C:\\Users\\Lenovo\\source\\repos\\Project\\Project\\ShapeType.cs",
+              "RelativeToolTip": "Project\\ShapeType.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAA0AAAAQAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-04-11T20:13:18.357Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
